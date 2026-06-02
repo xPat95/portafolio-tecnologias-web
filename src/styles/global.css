@@ -295,8 +295,8 @@ h3 {
 }
 
 .project-card {
-  grid-template-rows: auto auto 1fr auto;
-  min-height: 420px;
+  grid-template-rows: auto auto auto auto 1fr auto;
+  min-height: 620px;
   transition:
     border-color 160ms ease,
     box-shadow 160ms ease,
@@ -307,6 +307,34 @@ h3 {
   border-color: #c4d3ea;
   box-shadow: var(--shadow-md);
   transform: translateY(-2px);
+}
+
+.project-screenshot {
+  align-items: center;
+  aspect-ratio: 16 / 10;
+  background:
+    linear-gradient(135deg, #f8fafc, #eef2ff);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-sm);
+  color: var(--color-muted);
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.project-screenshot img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.project-screenshot--placeholder,
+.project-screenshot-fallback {
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 20px;
+  text-align: center;
 }
 
 .project-card p,
@@ -323,6 +351,21 @@ h3 {
   border-radius: var(--radius-sm);
   font-size: 0.92rem;
   padding: 12px 14px;
+}
+
+.project-details {
+  background: var(--color-surface-soft);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-sm);
+  color: #374151;
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 14px 16px 14px 34px;
+}
+
+.project-details li::marker {
+  color: var(--color-accent);
 }
 
 .tag-list {

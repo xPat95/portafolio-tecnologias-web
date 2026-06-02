@@ -1,6 +1,33 @@
 import { featuredProjects } from '../data/projects'
 import Section from './Section'
 
+function ProjectScreenshot({ alt, src }) {
+  if (!src) {
+    return (
+      <div className="project-screenshot project-screenshot--placeholder">
+        Captura del proyecto pendiente
+      </div>
+    )
+  }
+
+  return (
+    <div className="project-screenshot">
+      <img
+        alt={alt}
+        loading="lazy"
+        onError={(event) => {
+          event.currentTarget.hidden = true
+          event.currentTarget.nextElementSibling.hidden = false
+        }}
+        src={src}
+      />
+      <span className="project-screenshot-fallback" hidden>
+        Captura del proyecto pendiente
+      </span>
+    </div>
+  )
+}
+
 function Projects() {
   return (
     <Section
@@ -8,13 +35,23 @@ function Projects() {
       eyebrow="Proyectos destacados"
       title="Proyectos reales del curso"
     >
+      <p className="section-copy">
+        Los repositorios enlazados se muestran como evidencia tecnica de los
+        proyectos desarrollados durante el curso.
+      </p>
       <div className="projects-grid">
         {featuredProjects.map((project) => (
           <article className="project-card" key={project.name}>
+            <ProjectScreenshot alt={project.screenshotAlt} src={project.screenshot} />
             <div>
               <h3>{project.name}</h3>
               <p>{project.description}</p>
             </div>
+            <ul className="project-details">
+              {project.details.map((detail) => (
+                <li key={detail}>{detail}</li>
+              ))}
+            </ul>
             <ul className="tag-list">
               {project.technologies.map((technology) => (
                 <li key={technology}>{technology}</li>

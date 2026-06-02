@@ -1,8 +1,19 @@
 export const featuredProjects = [
   {
     name: 'Tienda de Camisolas Espanolas',
+    screenshot: '/projects/camisolas.png',
+    screenshotAlt: 'Captura de Tienda de Camisolas Espanolas',
     description:
       'Aplicacion full-stack para gestionar una tienda de camisolas de futbol, desarrollada con frontend en React, backend en Express y base de datos PostgreSQL. Incluye gestion de productos, clientes, ventas, reportes SQL y una version avanzada con autenticacion, roles, procedimientos almacenados y uso de ORM.',
+    details: [
+      'Proyecto full-stack principal.',
+      'Frontend en React + Vite.',
+      'Backend en Express.',
+      'Base de datos PostgreSQL.',
+      'Uso de Docker y Docker Compose.',
+      'Reportes SQL.',
+      'Version avanzada en branch proyecto-3.',
+    ],
     technologies: [
       'React',
       'Vite',
@@ -28,8 +39,17 @@ export const featuredProjects = [
   },
   {
     name: 'World Cup Sticker Tracker',
+    screenshot: '/projects/stickers.png',
+    screenshotAlt: 'Captura de World Cup Sticker Tracker',
     description:
       'Aplicacion para administrar un album digital de estampillas del Mundial 2026. El proyecto esta separado en frontend y backend, consume una API REST, permite consultar, filtrar, ordenar, actualizar estados, manejar repetidas y visualizar progreso del album.',
+    details: [
+      'Proyecto separado en frontend y backend.',
+      'Frontend publicado en GitHub Pages.',
+      'Backend desplegado en Render.',
+      'API REST documentada con Swagger.',
+      'CRUD, filtros, ordenamiento, paginacion y estadisticas.',
+    ],
     technologies: [
       'HTML',
       'CSS',
@@ -59,6 +79,10 @@ export const featuredProjects = [
         href: 'https://github.com/xPat95/proyecto1-world-cup-backend',
       },
       {
+        label: 'Backend deploy',
+        href: 'https://proyecto1-world-cup-backend.onrender.com',
+      },
+      {
         label: 'API Docs',
         href: 'https://proyecto1-world-cup-backend.onrender.com/docs',
       },
@@ -66,8 +90,19 @@ export const featuredProjects = [
   },
   {
     name: 'Snake Game React + Vite',
+    screenshot: '/projects/snake.png',
+    screenshotAlt: 'Captura de Snake Game React + Vite',
     description:
       'Juego clasico de Snake desarrollado con React y Vite. Implementa manejo de estado, eventos de teclado, movimiento continuo, crecimiento de la serpiente, deteccion de colisiones, puntaje, estado de game over y reinicio de partida.',
+    details: [
+      'Proyecto frontend interactivo.',
+      'React + Vite.',
+      'Manejo de estado.',
+      'Eventos de teclado.',
+      'Colisiones.',
+      'Puntaje.',
+      'Game over y reinicio.',
+    ],
     technologies: [
       'React',
       'Vite',
