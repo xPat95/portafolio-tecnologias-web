@@ -16,7 +16,7 @@ export const stackGroups = [
     items: ['Docker', 'Docker Compose', 'Git', 'GitHub'],
   },
   {
-    title: 'Buenas practicas',
+    title: 'Buenas prácticas',
     items: [
       'README',
       'Estructura de repositorios',

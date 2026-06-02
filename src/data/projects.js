@@ -1,10 +1,10 @@
 export const featuredProjects = [
   {
-    name: 'Tienda de Camisolas Espanolas',
+    name: 'Tienda de Camisolas Españolas',
     screenshot: '/projects/camisolas.png',
-    screenshotAlt: 'Captura de Tienda de Camisolas Espanolas',
+    screenshotAlt: 'Captura de Tienda de Camisolas Españolas',
     description:
-      'Aplicacion full-stack para gestionar una tienda de camisolas de futbol, desarrollada con frontend en React, backend en Express y base de datos PostgreSQL. Incluye gestion de productos, clientes, ventas, reportes SQL y una version avanzada con autenticacion, roles, procedimientos almacenados y uso de ORM.',
+      'Aplicación full-stack para gestionar una tienda de camisolas de fútbol, desarrollada con frontend en React, backend en Express y base de datos PostgreSQL. Incluye gestión de productos, clientes, ventas, reportes SQL y una versión avanzada con autenticación, roles, procedimientos almacenados y uso de ORM.',
     details: [
       'Proyecto full-stack principal.',
       'Frontend en React + Vite.',
@@ -12,7 +12,7 @@ export const featuredProjects = [
       'Base de datos PostgreSQL.',
       'Uso de Docker y Docker Compose.',
       'Reportes SQL.',
-      'Version avanzada en branch proyecto-3.',
+      'Versión avanzada en branch proyecto-3.',
     ],
     technologies: [
       'React',
@@ -29,7 +29,7 @@ export const featuredProjects = [
       'GitHub',
     ],
     note:
-      'Version avanzada disponible en la branch proyecto-3. No se enlaza main porque la version usada para el portafolio corresponde a esa rama especifica.',
+      'Versión avanzada disponible en la branch proyecto-3. No se enlaza main porque la versión usada para el portafolio corresponde a esa rama específica.',
     links: [
       {
         label: 'Ver repositorio',
@@ -43,13 +43,13 @@ export const featuredProjects = [
     screenshotAlt: 'Captura de World Cup Sticker Tracker',
     screenshotFit: 'contain',
     description:
-      'Aplicacion para administrar un album digital de estampillas del Mundial 2026. El proyecto esta separado en frontend y backend, consume una API REST, permite consultar, filtrar, ordenar, actualizar estados, manejar repetidas y visualizar progreso del album.',
+      'Aplicación para administrar un álbum digital de estampillas del Mundial 2026. El proyecto está separado en frontend y backend, consume una API REST, permite consultar, filtrar, ordenar, actualizar estados, manejar repetidas y visualizar progreso del álbum.',
     details: [
       'Proyecto separado en frontend y backend.',
       'Frontend publicado en GitHub Pages.',
       'Backend desplegado en Render.',
       'API REST documentada con Swagger.',
-      'CRUD, filtros, ordenamiento, paginacion y estadisticas.',
+      'CRUD, filtros, ordenamiento, paginación y estadísticas.',
     ],
     technologies: [
       'HTML',
@@ -65,7 +65,7 @@ export const featuredProjects = [
       'Render',
     ],
     note:
-      'El backend esta desplegado en Render y puede tardar unos segundos en responder si el servicio esta dormido.',
+      'El backend está desplegado en Render y puede tardar unos segundos en responder si el servicio está dormido.',
     links: [
       {
         label: 'Ver demo',
@@ -94,7 +94,7 @@ export const featuredProjects = [
     screenshot: '/projects/snake.png',
     screenshotAlt: 'Captura de Snake Game React + Vite',
     description:
-      'Juego clasico de Snake desarrollado con React y Vite. Implementa manejo de estado, eventos de teclado, movimiento continuo, crecimiento de la serpiente, deteccion de colisiones, puntaje, estado de game over y reinicio de partida.',
+      'Juego clásico de Snake desarrollado con React y Vite. Implementa manejo de estado, eventos de teclado, movimiento continuo, crecimiento de la serpiente, detección de colisiones, puntaje, estado de game over y reinicio de partida.',
     details: [
       'Proyecto frontend interactivo.',
       'React + Vite.',

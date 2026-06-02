@@ -3,7 +3,7 @@ import Section from './Section'
 
 function Stack() {
   return (
-    <Section id="stack" eyebrow="Stack tecnico" title="Tecnologias y herramientas">
+    <Section id="stack" eyebrow="Stack técnico" title="Tecnologías y herramientas">
       <div className="stack-grid">
         {stackGroups.map((group) => (
           <article className="stack-group" key={group.title}>

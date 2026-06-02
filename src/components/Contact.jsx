@@ -5,13 +5,13 @@ function Contact() {
     <Section id="contacto" eyebrow="Contacto" title="Enlaces finales">
       <p className="section-copy">
         Disponible para conversar sobre proyectos web, oportunidades junior y
-        aprendizaje practico en equipos de desarrollo.
+        aprendizaje práctico en equipos de desarrollo.
       </p>
       <div className="contact-actions">
         <a href="mailto:pabloatoledog95@gmail.com">pabloatoledog95@gmail.com</a>
         <a
           className="primary-link"
-          href="https://github.com/xPat95/portafolio-tecnologias-web.git"
+          href="https://github.com/xPat95/portafolio-tecnologias-web"
           target="_blank"
           rel="noopener noreferrer"
         >

@@ -1,6 +1,6 @@
 function Header() {
   const navItems = [
-    { href: '#sobre-mi', label: 'Sobre mi' },
+    { href: '#sobre-mi', label: 'Sobre mí' },
     { href: '#stack', label: 'Stack' },
     { href: '#proyectos', label: 'Proyectos' },
     { href: '#proceso', label: 'Proceso' },
@@ -12,7 +12,7 @@ function Header() {
       <a className="site-logo" href="#inicio">
         Pablo Toledo
       </a>
-      <nav className="site-nav" aria-label="Navegacion principal">
+      <nav className="site-nav" aria-label="Navegación principal">
         {navItems.map((item) => (
           <a key={item.href} href={item.href}>
             {item.label}

@@ -36,7 +36,7 @@ function Projects() {
       title="Proyectos reales del curso"
     >
       <p className="section-copy">
-        Los repositorios enlazados se muestran como evidencia tecnica de los
+        Los repositorios enlazados se muestran como evidencia técnica de los
         proyectos desarrollados durante el curso.
       </p>
       <div className="projects-grid">
