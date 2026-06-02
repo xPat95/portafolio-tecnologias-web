@@ -1,7 +1,7 @@
 import { featuredProjects } from '../data/projects'
 import Section from './Section'
 
-function ProjectScreenshot({ alt, src }) {
+function ProjectScreenshot({ alt, fit, src }) {
   if (!src) {
     return (
       <div className="project-screenshot project-screenshot--placeholder">
@@ -11,7 +11,7 @@ function ProjectScreenshot({ alt, src }) {
   }
 
   return (
-    <div className="project-screenshot">
+    <div className={`project-screenshot project-screenshot--${fit ?? 'cover'}`}>
       <img
         alt={alt}
         loading="lazy"
@@ -42,7 +42,11 @@ function Projects() {
       <div className="projects-grid">
         {featuredProjects.map((project) => (
           <article className="project-card" key={project.name}>
-            <ProjectScreenshot alt={project.screenshotAlt} src={project.screenshot} />
+            <ProjectScreenshot
+              alt={project.screenshotAlt}
+              fit={project.screenshotFit}
+              src={project.screenshot}
+            />
             <div>
               <h3>{project.name}</h3>
               <p>{project.description}</p>

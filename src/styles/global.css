@@ -329,6 +329,10 @@ h3 {
   width: 100%;
 }
 
+.project-screenshot--contain img {
+  object-fit: contain;
+}
+
 .project-screenshot--placeholder,
 .project-screenshot-fallback {
   font-size: 0.92rem;

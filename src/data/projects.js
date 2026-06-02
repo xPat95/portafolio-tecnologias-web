@@ -41,6 +41,7 @@ export const featuredProjects = [
     name: 'World Cup Sticker Tracker',
     screenshot: '/projects/stickers.png',
     screenshotAlt: 'Captura de World Cup Sticker Tracker',
+    screenshotFit: 'contain',
     description:
       'Aplicacion para administrar un album digital de estampillas del Mundial 2026. El proyecto esta separado en frontend y backend, consume una API REST, permite consultar, filtrar, ordenar, actualizar estados, manejar repetidas y visualizar progreso del album.',
     details: [
