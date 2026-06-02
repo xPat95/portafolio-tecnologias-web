@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer className="site-footer">
-      <p>Portafolio de Tecnologias Web</p>
+      <p>Pablo Toledo - Portafolio de Tecnologias Web</p>
     </footer>
   )
 }
