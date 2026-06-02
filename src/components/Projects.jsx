@@ -1,4 +1,4 @@
-import { featuredProjects } from '../data/portfolio'
+import { featuredProjects } from '../data/projects'
 import Section from './Section'
 
 function Projects() {
@@ -6,7 +6,7 @@ function Projects() {
     <Section
       id="proyectos"
       eyebrow="Proyectos destacados"
-      title="Trabajos preparados para documentar"
+      title="Proyectos reales del curso"
     >
       <div className="projects-grid">
         {featuredProjects.map((project) => (
@@ -20,9 +20,18 @@ function Projects() {
                 <li key={technology}>{technology}</li>
               ))}
             </ul>
-            <div className="project-actions" aria-label="Enlaces pendientes">
-              <span>Repositorio pendiente</span>
-              <span>Demo pendiente</span>
+            {project.note && <p className="project-note">{project.note}</p>}
+            <div className="project-actions" aria-label={`Enlaces de ${project.name}`}>
+              {project.links.map((link) => (
+                <a
+                  href={link.href}
+                  key={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {link.label}
+                </a>
+              ))}
             </div>
           </article>
         ))}

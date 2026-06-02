@@ -13,11 +13,11 @@ function Contact() {
           className="primary-link"
           href="https://github.com/xPat95"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
         >
           GitHub
         </a>
-        <span className="pending-link">Repositorio del portafolio pendiente</span>
+        {/* Espacio reservado para agregar el repositorio del portafolio. */}
       </div>
     </Section>
   )

@@ -20,7 +20,7 @@ function Hero() {
           className="secondary-link"
           href="https://github.com/xPat95"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
         >
           GitHub
         </a>

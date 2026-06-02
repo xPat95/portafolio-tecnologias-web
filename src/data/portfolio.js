@@ -25,27 +25,6 @@ export const stackGroups = [
   },
 ]
 
-export const featuredProjects = [
-  {
-    name: 'Tienda de Camisolas Espanolas',
-    description:
-      'Proyecto de tienda web preparado para presentar catalogo, flujo de compra y separacion entre interfaz y datos.',
-    technologies: ['React', 'JavaScript', 'CSS'],
-  },
-  {
-    name: 'World Cup Sticker Tracker',
-    description:
-      'Aplicacion para organizar progreso de album, controlar stickers faltantes y trabajar con datos estructurados.',
-    technologies: ['React', 'Vite', 'JavaScript'],
-  },
-  {
-    name: 'Snake Game React + Vite',
-    description:
-      'Juego construido con React y Vite para practicar estado, eventos del teclado y actualizacion visual en tiempo real.',
-    technologies: ['React', 'Vite', 'CSS'],
-  },
-]
-
 export const processSteps = [
   'Analizar requisitos antes de programar.',
   'Separar componentes y responsabilidades.',
