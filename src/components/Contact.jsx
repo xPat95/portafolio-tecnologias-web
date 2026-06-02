@@ -11,13 +11,12 @@ function Contact() {
         <a href="mailto:pabloatoledog95@gmail.com">pabloatoledog95@gmail.com</a>
         <a
           className="primary-link"
-          href="https://github.com/xPat95"
+          href="https://github.com/xPat95/portafolio-tecnologias-web.git"
           target="_blank"
           rel="noopener noreferrer"
         >
-          GitHub
+          Repositorio del portafolio
         </a>
-        {/* Espacio reservado para agregar el repositorio del portafolio. */}
       </div>
     </Section>
   )
